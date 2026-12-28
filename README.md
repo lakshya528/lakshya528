@@ -1,5 +1,8 @@
+
+
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=D32F2F&height=220&section=header&text=Lakshya%20Uppal&fontSize=55&fontColor=ffffff&desc=Curious%20today%2C%20capable%20tomorrow&descAlignY=55&descSize=18" width="100%" alt="Lakshya Uppal" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=D32F2F&height=220&section=header&text=Lakshya%20Uppal&fontSize=55&fontAlignY=35&fontColor=ffffff&desc=Curious%20today%2C%20capable%20tomorrow&descAlignY=58&descSize=18" width="100%" alt="Lakshya Uppal" />
+</p>
 </p>
 
 <p align="center">
